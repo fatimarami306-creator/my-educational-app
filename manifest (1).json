@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "مذكرة أستاذ الابتدائي",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "مذكرة",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "description": "تطبيق تربوي لتحضير القبلي للأستاذ وتنظيم العمل",
+  "id": "com.bouyazrou.educationalapp"
+}
