@@ -1,4 +1,5 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>مذكرتي الذكية للتعليم الابتدائي</title>
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0f6b5c"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>مذكرتي الذكية للتعليم الابتدائي</title>
 <style>
 :root{--bg:#f6f4ee;--sf:#fff;--tx:#1d2b2a;--mu:#5d6b69;--ac:#0f6b5c;--bd:#cfd8d4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121a19;--sf:#1b2625;--tx:#e8f0ee;--mu:#9fb0ad;--ac:#4cc4ad;--bd:#33433f}}
@@ -15,8 +16,7 @@ td textarea{width:100%;min-height:64px}td input[type=time]{width:92px}.t2{direct
 @media print{body{background:#fff;color:#000;padding:0}.bar,.nop,button{display:none!important}td textarea{border:0;resize:none}table{min-width:0}:root,:root:not([data-theme=light]){--bg:#fff;--sf:#fff;--tx:#000;--bd:#888;--mu:#333}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}table,td{background:#fff!important;color:#000!important}th{background:#0f6b5c!important;color:#fff!important}textarea,input,select{color:#000!important;background:transparent!important}}
 body.off .ai,body.noai .ai{display:none}
 </style>
-<link rel="manifest" href="
- manifest.json"></head><body>
+</head><body>
 <h1>مذكرتي الذكية للتعليم الابتدائي</h1><div class="sub">النسخة التجريبية — تعمل بدون إنترنت</div>
 <div class="sub" style="font-weight:700;color:var(--ac)">من إعداد الأستاذ محمد بويزرو — مديرية تازة</div>
 <div class="bar nop">
@@ -639,4 +639,4 @@ function word(){try{const M="application/vnd.openxmlformats-officedocument.wordp
 (function init(){const sync=()=>{document.body.classList.toggle("off",!navigator.onLine);document.body.classList.toggle("noai",typeof claude==="undefined")};sync();addEventListener("online",sync);addEventListener("offline",sync);$("dt").value=new Date().toISOString().slice(0,10);
  fillSel("lv",LV.map((t,i)=>[i+1,t]),6);fillSel("un",[[0,"تقويم تشخيصي"],...UN.map((t,i)=>[i+1,"الوحدة "+t])],1);setWeeks();fillSel("dy",[1,2,3,4,5,6].map(i=>[i,i]),1);
  $("un").onchange=()=>{setWeeks();gen()};$("lv").onchange=$("wk").onchange=$("dy").onchange=$("ty").onchange=gen;$("sess").onchange=$("first").onchange=()=>{setSched();retime();render()};$("dt").onchange=render;list();gen()})();
-</script></body></html>
+</script><script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script></body></html>
